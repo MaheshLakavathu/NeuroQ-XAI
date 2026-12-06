@@ -1,0 +1,4 @@
+patient_id,alpha_synuclein,dat_scan_sbr,dopamine_hva,snca_expression,lrrk2_expression,park7_dj1_expression,pink1_expression,gba_activity,nfl_serum,il6_cytokine,tnf_alpha,uric_acid,clinical_diagnosis
+PATIENT_001_HEALTHY,1840.0,2.85,43.2,1.05,0.95,1.02,1.01,14.8,11.0,1.6,4.3,6.0,Healthy_Control
+PATIENT_002_EARLY_PD,1390.0,1.68,28.5,1.62,1.48,0.72,0.76,10.5,20.1,3.6,7.4,4.2,Early_Stage_PD
+PATIENT_003_ADVANCED_PD,890.0,0.82,13.8,2.92,2.45,0.35,0.39,5.1,37.8,7.1,14.2,2.7,Advanced_PD

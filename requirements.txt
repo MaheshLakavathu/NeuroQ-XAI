@@ -1,0 +1,38 @@
+# Core Scientific & Data Processing (NumPy <2.0 keeps TensorFlow, SHAP, Numba & Qiskit-ML compatible)
+numpy>=1.24.0,<2.0.0
+pandas>=2.0.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+joblib>=1.3.0
+
+# Deep Learning & Multimodal Fusion
+tensorflow>=2.15.0
+
+# Quantum Machine Learning (Qiskit)
+qiskit>=1.1.0
+qiskit-machine-learning>=0.8.0
+
+# Explainable AI
+shap>=0.44.0
+
+# Audio / Speech Processing
+librosa>=0.10.1
+soundfile>=0.12.1
+
+# Computer Vision / Handwriting Processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# Visualization (styled with #315C4C, #F2A7B5, #FFF7E8)
+matplotlib>=3.8.0
+
+# Backend API
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.9
+pydantic>=2.6.0
+
+# Testing
+pytest>=8.0.0
+httpx>=0.27.0
